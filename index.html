@@ -1,0 +1,148 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+
+    <title>Moe's Cakes</title>
+
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+
+    <link rel="stylesheet" href="./css/main.css" />
+</head>
+<body>
+
+    <header class="header">
+        <nav class="navbar">
+            <a href="#" class="logo">
+                <img src="./images/logo.png" alt="Moe's Cakes Logo">
+            </a>
+
+            <button class="hamburger" id="hamburger" type="button" aria-label="Open menu">
+                <span></span>
+                <span></span>
+                <span></span>
+            </button>
+
+            <ul class="nav-menu" id="navMenu">
+                <li class="nav-item"><a href="#home">Home</a></li>
+                <li class="nav-item"><a href="#services">Our Services</a></li>
+                <li class="nav-item"><a href="#gallery">Gallery</a></li>
+                <li class="nav-item"><a href="#order" class="btn">Order Now</a></li>
+            </ul>
+        </nav>
+    </header>
+
+    <main>
+        <section class="intro" id="home">
+            <div class="intro-content">
+                <h1>Welcome To Moe's Cakes</h1>
+                <p>Delicious custom cakes baked with love for every special moment.</p>
+                <a href="#order" class="hero-btn">Order Now</a>
+            </div>
+        </section>
+
+        <section class="services" id="services">
+            <h2>Our Services</h2>
+
+            <div class="services-container">
+                <div class="card">
+                    <h3>Custom Cakes</h3>
+                    <p>We design beautiful cakes based on your style, theme, and requirements.</p>
+                </div>
+
+                <div class="card">
+                    <h3>Sweet Cupcakes</h3>
+                    <p>Perfectly baked cupcakes for birthdays, events, gifts, and special occasions.</p>
+                </div>
+
+                <div class="card">
+                    <h3>Packages</h3>
+                    <p>We offer customized packages for meetings, parties, and celebrations.</p>
+                </div>
+            </div>
+        </section>
+
+        <section class="gallery" id="gallery">
+            <h2>Our Cakes</h2>
+
+            <div class="slideshow-container">
+                <div class="mySlides fade">
+                    <img src="./images/cake1.jpg" alt="Custom cake">
+                    <div class="text">Custom Cakes</div>
+                </div>
+
+                <div class="mySlides fade">
+                    <img src="./images/cake2.jpg" alt="Cupcakes">
+                    <div class="text">Sweet Cupcakes</div>
+                </div>
+
+                <div class="mySlides fade">
+                    <img src="./images/cake3.jpg" alt="Cake package">
+                    <div class="text">Event Packages</div>
+                </div>
+
+                <button class="prev" type="button" onclick="plusSlides(-1)">&#10094;</button>
+                <button class="next" type="button" onclick="plusSlides(1)">&#10095;</button>
+            </div>
+
+            <div class="dots">
+                <button class="dot" type="button" onclick="currentSlide(1)"></button>
+                <button class="dot" type="button" onclick="currentSlide(2)"></button>
+                <button class="dot" type="button" onclick="currentSlide(3)"></button>
+            </div>
+        </section>
+
+        <section class="order-now" id="order">
+            <h2>Order Now</h2>
+
+            <form>
+                <div class="form-group">
+                    <label for="name">Name</label>
+                    <input type="text" id="name" placeholder="Enter your name" required>
+                </div>
+
+                <div class="form-group">
+                    <label for="email">Email Address</label>
+                    <input type="email" id="email" placeholder="Enter your email" required>
+                </div>
+
+                <div class="form-group">
+                    <label for="phone">Cell Number</label>
+                    <input type="tel" id="phone" placeholder="Enter your cell number" required>
+                </div>
+
+                <div class="form-group">
+                    <label for="company">Company</label>
+                    <input type="text" id="company" placeholder="Optional">
+                </div>
+
+                <div class="form-group">
+                    <label for="message">Order Details</label>
+                    <textarea id="message" placeholder="Tell us what cake you would like..." required></textarea>
+                </div>
+
+                <button type="submit">Send Order</button>
+            </form>
+        </section>
+    </main>
+
+    <footer class="footer">
+        <div class="social-icons">
+            <img src="./images/icons/facebook.png" alt="Facebook">
+            <img src="./images/icons/social.png" alt="Instagram">
+            <img src="./images/icons/tik-tok.png" alt="TikTok">
+            <img src="./images/icons/youtube.png" alt="YouTube">
+        </div>
+
+        <p>Copyright © Moe's Cakes</p>
+    </footer>
+
+    <script src="./js/script.js">
+        
+    </script>
+
+</body>
+</html>
